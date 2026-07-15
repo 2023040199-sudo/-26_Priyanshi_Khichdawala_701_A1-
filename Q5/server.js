@@ -11,5 +11,5 @@ input
   .pipe(zlib.createGunzip())
   .pipe(output)
   .on('finish', () => {
-    console.log('hi.txt created successfully');
+    console.log('hi.txt unzipped successfully');
   });
