@@ -1,0 +1,15 @@
+{
+  "name": "q8",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node server.js",
+    "server": "node server.js",
+    "dev": "nodemon index.js",
+    "hello": "echo Hello World"
+  },
+  "author": "",
+  "license": "ISC"
+}

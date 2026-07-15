@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "nodemailer": "^9.0.3"
+  },
+  "name": "nodemailer-lite",
+  "version": "1.0.1",
+  "description": "A friendly, minimal wrapper around [nodemailer](https://nodemailer.com) for sending email from any provider — without the verbose transporter config, callback juggling, or cryptic auth errors.",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}

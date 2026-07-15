@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AJAX Example</title>
+    <script>
+        async function getHello() {
+            await fetch("http://localhost:8000/gethello")
+                .then(response => response.text())
+                .then(data => {
+
+                    document.getElementById("result").innerHTML = data;
+                })
+                .catch(err => console.log(err));
+        }
+
+    </script>
+</head>
+<body>
+
+    <h2>AJAX Demo</h2>
+
+    <button onclick="getHello()">Get Hello</button>
+
+    <p id="result"></p>
+
+    
+
+</body>
+</html>
